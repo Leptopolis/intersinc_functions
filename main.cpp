@@ -130,8 +130,10 @@ int main() {
     
     // Вызов функции поиска максимума
     status = findMaxValueSSE(arr.data(), maxVal, maxIndex, arr.size());
-    //status = find_massive(arr.data(), maxVal, maxIndex, arr.size());
-    if (status == SUCCESS) {
+    float maxValT;
+    int maxIndexT;
+    status = find_massive(arr.data(), maxValT, maxIndexT, arr.size());
+    if (maxValT == maxVal && status == SUCCESS) {
         std::cout << "Maximum value: " << maxVal << std::endl;
         std::cout << "Index: " << maxIndex << std::endl;
     } else {
